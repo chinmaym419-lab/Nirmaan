@@ -1,0 +1,6 @@
+{
+  "name": "NELE AI — Rent Right",
+  "description": "Understand your rental agreement before you sign. Protect your deposit after you move in. AI Tenant Protection Copilot for Indian tenants.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
